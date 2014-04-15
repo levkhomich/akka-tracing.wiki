@@ -16,7 +16,7 @@ TBD
 
 ## Sampling
 
-Sampling is performed using `trace.sample(msg)` method. Recommended way of message sampling is to call this method as soon as you can after message was received by your actor system.
+Sampling is performed using `trace.sample(msg)` method. Recommended way of message sampling is to call this method as soon as you can after message was received by your actor system. Sampling rate can be changed using `akka.tracing.sample-rate` config parameter.
 
 ## Annotating traces
 
@@ -29,4 +29,4 @@ There are several methods allowing you to annotate traces:
 
 ## Submitting
 
-After you mark that message processing was finished by calling `trace.recordServerSend(msg)` corresponding trace will be closed and submitted to collector service.
+After you mark that message processing was finished by marking response with `someMessage.asResponseTo(request)`. Corresponding trace will be closed and submitted to collector service.
