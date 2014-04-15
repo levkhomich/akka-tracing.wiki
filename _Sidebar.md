@@ -1,5 +1,5 @@
 * [[Home]]
 * [[Setup]]
 * Usage
-    * [[Tracing overview]]
+    * [[Overview]]
     * [[Trace logging]]
