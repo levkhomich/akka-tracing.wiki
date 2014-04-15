@@ -1,0 +1,32 @@
+Every message's trace lifecycle consists of several stages:
+
+1. *Sampling*. Before actual trace is created, message needs to be successfully sampled. Such mechanism allows setup tracing extension to sample only some part of messages to reduce overhead when used in production environment.
+1. *Annotating*. Any (created) trace can be annotated by basic and binary annotations. Basic annotations contain timestamp and description and can be displayed in timeline. Binary annotations are key-value pairs attached to trace itself.
+1. *Submitting*. After some message was explicitly marked as response to traced message, corresponding trace is sent to (external) collector service. If response remains unspecified, trace will be sent anyway after some timeout. Any annotations written to already submitted trace are ignored.
+
+## API Setup
+
+### Scala
+
+All you need is to mark all traceable messages your system uses with `TracingSupport` trait and mix all actors from which you want to annotate your traces with `ActorTracing`.
+
+### Java
+
+TBD
+
+## Sampling
+
+Sampling is performed using `trace.sample(msg)` method. Recommended way of message sampling is to call this method as soon as you can after message was received by your actor system.
+
+## Annotating traces
+
+There are several methods allowing you to annotate traces:
+
+1. `trace.recordRPCName(msg, serviceName, rpcName)` - names request's span using `rpcName` and marks that it belongs to `serviceName`.
+1. `trace.record(msg, annotation)` - attaches string annotation to message trace timeline. Such annotations can be used by `annotation` filter in Web UI.
+1. `trace.recordKeyValue(msg, key, value)` - annotates trace by key-value pair, where value can be represented by String, Short, Int, Long, Boolean, Double or Array[Byte]. This kind of annotations can be used by `key-value` filter in Web UI.
+1. `trace.recordException(msg, exception)` - pipes exception stack trace to message trace timeline.
+
+## Submitting
+
+After you mark that message processing was finished by calling `trace.recordServerSend(msg)` corresponding trace will be closed and submitted to collector service.
