@@ -12,7 +12,16 @@ All you need is to mark all traceable messages your system uses with `TracingSup
 
 ### Java
 
-TBD
+While you can access all tracing features from Java API, it can be confusing sometimes.
+
+You have two options on how to mark your traceable messages:
+- extend `japi.TracingSupport`
+- implement `BaseTracingSupport` and it's methods as it done in [`japi.TracingSupport`](https://github.com/levkhomich/akka-tracing/blob/master/core/src/main/java/com/github/levkhomich/akka/tracing/japi/TracingSupport.java)
+
+To access extension itself, define `trace` field:
+```Java
+TracingExtensionImpl trace = (TracingExtensionImpl) TracingExtension.apply(context().system());
+```
 
 ## Sampling
 
@@ -30,3 +39,8 @@ There are several methods allowing you to annotate traces:
 ## Submitting
 
 After you mark that message processing was finished by marking response with `someMessage.asResponseTo(request)`. Corresponding trace will be closed and submitted to collector service.
+
+## Examples
+
+- [Scala API](https://github.com/levkhomich/akka-tracing/tree/master/examples/src/main/scala/org/example)
+- [Java API](https://github.com/levkhomich/akka-tracing/tree/master/examples/src/main/java/org/example/javaapi)
