@@ -25,13 +25,13 @@ TracingExtensionImpl trace = (TracingExtensionImpl) TracingExtension.apply(conte
 
 ## Sampling
 
-Sampling is performed using `trace.sample(msg)` method. Recommended way of message sampling is to call this method as soon as you can after message was received by your actor system. Sampling rate can be changed using `akka.tracing.sample-rate` config parameter.
+Sampling is performed using `trace.sample(msg)` (0.2) or `trace.sample(msg, serviceName, rpcName)` (0.3) method. Recommended way of message sampling is to call this method as soon as you can after message was received by your actor system. Sampling rate can be changed using `akka.tracing.sample-rate` config parameter.
 
 ## Annotating traces
 
 There are several methods allowing you to annotate traces:
 
-1. `trace.recordRPCName(msg, serviceName, rpcName)` - names request's span using `rpcName` and marks that it belongs to `serviceName`.
+1. version 0.2 only. `trace.recordRPCName(msg, serviceName, rpcName)` - names request's span by `rpcName` and marks that it belongs to `serviceName`.
 1. `trace.record(msg, annotation)` - attaches string annotation to message trace timeline. Such annotations can be used by `annotation` filter in Web UI.
 1. `trace.recordKeyValue(msg, key, value)` - annotates trace by key-value pair, where value can be represented by String, Short, Int, Long, Boolean, Double or Array[Byte]. This kind of annotations can be used by `key-value` filter in Web UI.
 1. `trace.recordException(msg, exception)` - pipes exception stack trace to message trace timeline.
