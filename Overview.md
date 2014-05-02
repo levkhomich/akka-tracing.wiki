@@ -42,5 +42,5 @@ After you mark that message processing was finished by marking response with `so
 
 ## Examples
 
-- [Scala API](https://github.com/levkhomich/activator-akka-tracing/tree/master/src/main/scala/org/example)
-- [Java API](https://github.com/levkhomich/activator-akka-tracing/tree/master/src/main/java/org/example/javaapi)
+- [Scala API](https://github.com/levkhomich/activator-akka-tracing/tree/master/src/main/scala/sample)
+- [Java API](https://github.com/levkhomich/activator-akka-tracing/tree/master/src/main/java/sample/javaapi)
