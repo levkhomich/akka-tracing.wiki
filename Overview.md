@@ -25,7 +25,7 @@ TracingExtensionImpl trace = (TracingExtensionImpl) TracingExtension.apply(conte
 
 ## Sampling
 
-Sampling is performed using `trace.sample(msg)` (0.2) or `trace.sample(msg, serviceName, rpcName)` (0.3) method. It's recommended to call this method right after message was received by your actor system. Sampling rate can be changed using `akka.tracing.sample-rate` config parameter.
+Sampling is performed using `trace.sample(msg)` (before version 0.3) or `trace.sample(msg, serviceName, rpcName)` (version 0.3 and later) method. It's recommended to call this method right after message was received by your actor system. Sampling rate can be changed using `akka.tracing.sample-rate` config parameter.
 
 ## Annotating traces
 
