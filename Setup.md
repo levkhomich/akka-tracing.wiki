@@ -33,7 +33,7 @@ More comprehensive setup guide can be found [here](http://twitter.github.io/zipk
 Include extension to the list of your project's dependencies:
 
 ```scala
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.2"
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.3"
 ```
 
 or, if you want to experiment with snapshot:
@@ -41,7 +41,7 @@ or, if you want to experiment with snapshot:
 ```scala
 resolvers += "Sonatype snapshots" at "http://oss.sonatype.org/content/repositories/snapshots/"
 
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.3-SNAPSHOT" changing()
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.4-SNAPSHOT" changing()
 ```
 
 ### Maven
@@ -52,7 +52,7 @@ To use latest stable version:
 <dependency>
     <groupId>com.github.levkhomich</groupId>
     <artifactId>akka-tracing-core_2.10</artifactId>
-    <version>0.2</version>
+    <version>0.3</version>
 </dependency>
 ```
 
@@ -62,7 +62,7 @@ To use snapshot:
 <dependency>
     <groupId>com.github.levkhomich</groupId>
     <artifactId>akka-tracing-core_2.10</artifactId>
-    <version>0.3-SNAPSHOT</version>
+    <version>0.4-SNAPSHOT</version>
 </dependency>
 ```
 
