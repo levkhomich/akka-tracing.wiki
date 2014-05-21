@@ -1,9 +1,7 @@
 Spray support available only in snapshot version. SBT dependency:
 
 ```scala
-resolvers += "Sonatype snapshots" at "http://oss.sonatype.org/content/repositories/snapshots/"
-
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-spray" % "0.3-SNAPSHOT" changing()
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-spray" % "0.3" changing()
 ```
 
 Tracing directives are supplied by [`TracingDirectives`](https://github.com/levkhomich/akka-tracing/blob/master/spray/src/main/scala/com/github/levkhomich/akka/tracing/http/TracingDirectives.scala) trait. It should be mixed with Spray service actor. Then you can use `tracedHandleWith` and `tracedComplete` directives which do exact the same thing as original `handleWith` and `complete` but also enable tracing.
