@@ -1,3 +1,3 @@
-- [0.4](https://github.com/levkhomich/akka-tracing/issues?milestone=4) - WIP
+Currently developed version is [0.5](https://github.com/levkhomich/akka-tracing/issues?milestone=5).
 
 Check out [release notes folder](https://github.com/levkhomich/akka-tracing/tree/master/notes) to see change logs.
