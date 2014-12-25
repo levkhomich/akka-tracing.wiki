@@ -1,5 +1,5 @@
-Project is build using SBT and consists of two modules: akka-tracing-core and akka-tracing-spray.
-You can build and test it by typing:
+Project is build using SBT and consists of three modules: akka-tracing-core, akka-tracing-spray and akka-tracing-play.
+You can build and test them by typing:
 
 ```
 sbt 'clean' '+ test'
