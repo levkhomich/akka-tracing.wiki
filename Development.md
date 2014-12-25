@@ -4,7 +4,7 @@ Project is build using SBT and consists of three modules: akka-tracing-core, akk
 You can build and test them by typing:
 
 ```
-sbt 'clean' '+ test'
+sbt +test
 ```
 
 As you see from build command above, project supports cross-building. It should work for Scala versions 2.10.4 and 2.11.0 and JDK versions 6, 7 and 8 in any combinations.
