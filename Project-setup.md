@@ -1,22 +1,42 @@
 ## Dependencies
 
-**Play**
+### Play
 
 ```scala
 libraryDependencies += "com.github.levkhomich" %% "akka-tracing-play" % "0.4"
 ```
 
-**Spray**
+### Spray
 
 ```scala
 libraryDependencies += "com.github.levkhomich" %% "akka-tracing-spray" % "0.4"
 ```
 
-**Generic Akka Project**
+### Generic Akka Project
 
 ```scala
 libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.4"
 ```
+
+### Snapshots
+
+```scala
+resolvers += "Sonatype snapshots" at "http://oss.sonatype.org/content/repositories/snapshots/"
+
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.5-SNAPSHOT" changing()
+```
+
+Or, using maven:
+
+```xml
+<dependency>
+    <groupId>com.github.levkhomich</groupId>
+    <artifactId>akka-tracing-core_${project.scala.version}</artifactId>
+    <version>0.5-SNAPSHOT</version>
+</dependency>
+```
+
+Make sure you have [enabled Sonatype snapshots](http://stackoverflow.com/questions/7715321/how-to-download-snapshot-version-from-maven-snapshot-repository).
 
 ## Configuration
 
