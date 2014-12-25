@@ -1,7 +1,7 @@
 Currently developed version is [0.5](https://github.com/levkhomich/akka-tracing/issues?milestone=5).
 
 Project is build using SBT and consists of three modules: akka-tracing-core, akka-tracing-spray and akka-tracing-play.
-You can build and test them by typing:
+You can build and test them by running:
 
 ```
 sbt +test
