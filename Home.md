@@ -11,6 +11,7 @@ It allows you to:
 Distributed tracing approach used by Zipkin synergise with akka-remote and akka-cluster. Extension provides integration with [Play framework](https://github.com/levkhomich/akka-tracing/wiki/Play-integration) and [Spray toolkit](https://github.com/levkhomich/akka-tracing/wiki/Spray-integration).
 
 It is better to see once:
+
 ![trace example](https://raw.githubusercontent.com/levkhomich/akka-tracing/gh-pages/screenshots/timeline.png)
 
 ## Getting started
