@@ -51,7 +51,7 @@ There are several methods allowing you to annotate traces:
 
 ## Customising names
 
-Request's class simple name is used as a span name by default. You can change it by overriding `BaseTracingSupport.spanName` method. Service name written to span can be changed by overriding `ActorTracing.serviceName`
+Request's class simple name is used as a span name by default. You can change it by overriding `BaseTracingSupport.spanName` method. Service name written to span can be changed by overriding `ActorTracing.serviceName`.
 
 ## Submitting
 
