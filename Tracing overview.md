@@ -1,10 +1,10 @@
 ### Sampling
 
-Before actual trace is created, message needs to be successfully sampled. Such mechanism allows setup tracing extension to sample only some part of messages to reduce overhead when used in production environment.
+Before a trace is created, message needs to pass sampling phase. This mechanism allows to trace only some part of messages to reduce overhead when used in production environment. Sample rate can be set using application config.
 
 ### Annotating
 
-Any trace can be annotated by basic and binary annotations. Basic annotations contain timestamp and description and can be displayed in timeline. Binary annotations are key-value pairs attached to trace itself.
+Any trace can be annotated by basic and binary annotations. Basic annotations contain timestamp and description and can be displayed on a timeline. Binary annotations are key-value pairs attached to trace itself. Following example shows both of them:
 
 ![annotations example](https://raw.githubusercontent.com/levkhomich/akka-tracing/gh-pages/screenshots/annotations.png)
 
