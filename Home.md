@@ -12,7 +12,7 @@ Distributed tracing approach used by Zipkin synergise with akka-remote and akka-
 
 It is better to see once:
 
-![trace example](https://raw.githubusercontent.com/levkhomich/akka-tracing/gh-pages/screenshots/timeline.png)
+[![trace example](https://raw.githubusercontent.com/levkhomich/akka-tracing/gh-pages/screenshots/timeline.png)](https://raw.githubusercontent.com/levkhomich/akka-tracing/gh-pages/screenshots/timeline.png)
 
 ## Getting started
 
