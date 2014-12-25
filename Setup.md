@@ -24,7 +24,7 @@ bin/web
 
 Zipkin Web UI will be available via [http://localhost:8080](http://localhost:8080).
 
-More comprehensive setup guide can be found [here](http://twitter.github.io/zipkin/install.html).
+More comprehensive setup guide can be found [here](http://twitter.github.io/zipkin/Quickstart.html).
 
 ## Project
 
@@ -33,7 +33,7 @@ More comprehensive setup guide can be found [here](http://twitter.github.io/zipk
 Include extension to the list of your project's dependencies:
 
 ```scala
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.3"
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.4"
 ```
 
 or, if you want to experiment with snapshot:
@@ -41,7 +41,7 @@ or, if you want to experiment with snapshot:
 ```scala
 resolvers += "Sonatype snapshots" at "http://oss.sonatype.org/content/repositories/snapshots/"
 
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.4-SNAPSHOT" changing()
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.5-SNAPSHOT" changing()
 ```
 
 ### Maven
@@ -52,7 +52,7 @@ To use latest stable version:
 <dependency>
     <groupId>com.github.levkhomich</groupId>
     <artifactId>akka-tracing-core_2.10</artifactId>
-    <version>0.3</version>
+    <version>0.4</version>
 </dependency>
 ```
 
@@ -61,8 +61,8 @@ To use snapshot:
 ```xml
 <dependency>
     <groupId>com.github.levkhomich</groupId>
-    <artifactId>akka-tracing-core_2.10</artifactId>
-    <version>0.4-SNAPSHOT</version>
+    <artifactId>akka-tracing-core_2.11</artifactId>
+    <version>0.5-SNAPSHOT</version>
 </dependency>
 ```
 
