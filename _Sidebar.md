@@ -1,8 +1,9 @@
 * [[Home]]
-* [[Setup]]
-* Usage
-    * [[Overview]]
-    * [[Spray integration]]
+* [[Overview]]
+* Setup
+    * [[Zipkin setup]]
+    * [[Project setup]]
+* Instrumentation
     * [[Trace logging]]
     * [[Tracing call hierarchies]]
 * [[Development]]
