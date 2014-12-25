@@ -31,7 +31,10 @@
 
 * [activator template](https://github.com/levkhomich/activator-akka-tracing) with tutorial and zipkin install automation;
 * Scala 2.11 support;
-* [spray-routing integration](https://github.com/levkhomich/akka-tracing/wiki/Spray-integration);
+* [spray-routing integration](https://github.com/levkhomich/akka-tracing/wiki/Spray-integration).
+
+**Improvements**
+
 * reduced memory footprint and GC overhead;
 * performance improvements (up to 20%);
 * collector connectivity issues handling;
