@@ -25,6 +25,8 @@ TracingExtensionImpl trace = (TracingExtensionImpl) TracingExtension.apply(conte
 
 ## Sampling
 
+*This step can be skipped if you are using one of integration modules (i.e. Play or Spray).*
+
 Sampling is performed using `trace.sample(msg, serviceName, rpcName)` method. It's recommended to call this method right after message was received by your actor system. Sampling rate can be changed using `akka.tracing.sample-rate` config parameter or disabled by `akka.tracing.enabled` key.
 
 ## Annotating traces
@@ -37,7 +39,7 @@ There are several methods allowing you to annotate traces:
 
 ## Submitting
 
-After you mark that message processing was finished by marking response with `someMessage.asResponseTo(request)`. Corresponding trace will be closed and submitted to collector service.
+After you mark that message processing was finished by marking response with `someMessage.asResponseTo(request)` or, if you have no response, with `trace.finish(request)`. Corresponding trace will be closed and submitted to collector service.
 
 ## Examples
 
