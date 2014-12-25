@@ -1,7 +1,10 @@
 Trace logging functionality allows you to pipe log records to traces.
 
 To use this feature, mix your actor with `TracingActorLogging` (instead of `ActorLogging`) and call any `log`'s method. Also you will need to add `TracingLogger` to the list of akka loggers:
-`loggers += "com.github.levkhomich.akka.tracing.TracingLogger"`
+
+```scala
+loggers += "com.github.levkhomich.akka.tracing.TracingLogger"
+```
 
 Short example:
 
