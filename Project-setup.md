@@ -1,30 +1,22 @@
 ## Dependencies
 
-### Play
-
-Play support is available via:
+**Play**
 
 ```scala
 libraryDependencies += "com.github.levkhomich" %% "akka-tracing-play" % "0.4"
 ```
 
-### Spray
-
-Spray support is available via:
+**Spray**
 
 ```scala
 libraryDependencies += "com.github.levkhomich" %% "akka-tracing-spray" % "0.4"
 ```
 
-### Generic Akka Project
-
-Include extension to the list of your project's dependencies:
+**Generic Akka Project**
 
 ```scala
 libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.4"
 ```
-
-You will need to [instrument request sampling](https://github.com/levkhomich/akka-tracing/wiki/Overview#sampling).
 
 ## Configuration
 
