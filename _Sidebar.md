@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Overview]]
+* [[Tracing overview]]
 * Setup
     * [[Zipkin setup]]
     * [[Project setup]]
