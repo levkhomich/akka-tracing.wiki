@@ -4,7 +4,7 @@
     * [[Zipkin setup]]
     * [[Project setup]]
 * [[Instrumentation]]
-    * [[Trace logging]]
+    * [[Logging to traces]]
     * [[Tracing call hierarchies]]
 * [[Development]]
 * [[Roadmap]]
