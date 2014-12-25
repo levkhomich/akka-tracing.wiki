@@ -2,7 +2,7 @@
 
 **New features**
 
-* Play framework support (and [activator template](https://github.com/levkhomich/activator-akka-tracing) to demonstrate it);
+* Play framework support (and [activator template](http://typesafe.com/activator/template/activator-play-tracing) to demonstrate it);
 * tracing flags support;
 * `akka.pattern.ask` wrapper to simplify ask tracing;
 * collector unavailability handling preventing excessive memory usage.
