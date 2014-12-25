@@ -27,6 +27,8 @@ TracingExtensionImpl trace = (TracingExtensionImpl) TracingExtension.apply(conte
 object Global extends TracingSettings
 ```
 
+Use `PlayActorTracing` instead of `ActorTracing`. Additionally, you can mix `PlayControllerTracing` in to controllers to support tracing features.
+
 ### Spray
 
 Routes handling traced requests should be changed to use tracing directives.
