@@ -49,9 +49,9 @@ There are several methods allowing you to annotate traces:
 1. `trace.recordKeyValue(msg, key, value)` - annotates trace by key-value pair, where value can be represented by String, Short, Int, Long, Boolean, Double or Array[Byte]. This kind of annotations can be used by `key-value` filter in Web UI.
 1. `trace.recordException(msg, exception)` - writes exception's stack trace to trace.
 
-## Customizing span names
+## Customising names
 
-Request's class simple name is used as a span name by default. You can change it by overriding `BaseTracingSupport.spanName` method.
+Request's class simple name is used as a span name by default. You can change it by overriding `BaseTracingSupport.spanName` method. Service name written to span can be changed by overriding `ActorTracing.serviceName`
 
 ## Submitting
 
