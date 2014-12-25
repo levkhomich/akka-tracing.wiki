@@ -3,7 +3,7 @@
 * Setup
     * [[Zipkin setup]]
     * [[Project setup]]
-* Instrumentation
+* [[Instrumentation]]
     * [[Trace logging]]
     * [[Tracing call hierarchies]]
 * [[Development]]
