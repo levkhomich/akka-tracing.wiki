@@ -21,7 +21,7 @@ libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.4"
 ### Snapshots
 
 ```scala
-resolvers += "Sonatype snapshots" at "http://oss.sonatype.org/content/repositories/snapshots/"
+resolvers += Resolver.sonatypeRepo("snapshots")
 
 libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.5-SNAPSHOT" changing()
 ```
