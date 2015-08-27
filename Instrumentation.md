@@ -45,7 +45,7 @@ If you not using Play or Spray, sampling needs to be instrumented explicitly usi
 
 There are several methods allowing you to annotate traces:
 
-1. `trace.record(msg, annotation)` - attaches string annotation to message trace timeline. Such annotations can be used by `annotation` filter in Web UI.
+1. `trace.record(msg, annotation)` - attaches string annotation to trace. Such annotation can be used by `annotation` filter in Web UI.
 1. `trace.recordKeyValue(msg, key, value)` - annotates trace by key-value pair, where value can be represented by String, Short, Int, Long, Boolean, Double or Array[Byte]. This kind of annotations can be used by `key-value` filter in Web UI.
 1. `trace.recordException(msg, exception)` - writes exception's stack trace to trace.
 
