@@ -1,19 +1,3 @@
-## What is it?
-
-A distributed tracing Akka extension based on Twitter's [Zipkin](http://twitter.github.io/zipkin/), which can be used as performance diagnostics and debugging tool.
-
-It allows you to:
-- trace call hierarchies inside an actor system;
-- debug request processing pipelines (you can log to traces, annotate them with custom key-value pairs);
-- see dependencies between derived requests and their contribution to resulting response time;
-- find and analyse slowest requests in your system.
-
-Distributed tracing approach used by Zipkin synergise with akka-remote and akka-cluster. Extension provides integration with Akka HTTP, Play framework and Spray toolkit.
-
-It is better to see once:
-
-[![trace example](https://raw.githubusercontent.com/levkhomich/akka-tracing/gh-pages/screenshots/timeline.png)](https://raw.githubusercontent.com/levkhomich/akka-tracing/gh-pages/screenshots/timeline.png)
-
 ## 0.5
 
 **New features:**
@@ -40,3 +24,13 @@ It is better to see once:
 * `trace.forcedSample` was deprecated, use `trace.sample(force = true)` instead
 * `child.asChildOf(parent)` was deprecated, use `trace.createChild(parent, child)` instead
 * `trace.finish` was deprecated, use `trace.record(ts, TracingAnnotations.ServerSend)` instead
+
+## What is it?
+
+A distributed tracing Akka extension based on Twitter's [Zipkin](http://twitter.github.io/zipkin/), which can be used as performance diagnostics and debugging tool.
+
+It allows you to:
+- trace call hierarchies inside an actor system;
+- debug request processing pipelines (you can log to traces, annotate them with custom key-value pairs);
+- see dependencies between derived requests and their contribution to resulting response time;
+- find and analyse slowest requests in your system.
