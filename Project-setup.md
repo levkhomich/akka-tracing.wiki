@@ -3,19 +3,25 @@
 ### Play
 
 ```scala
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-play" % "0.4"
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-play" % "0.5"
+```
+
+### Akka HTTP
+
+```scala
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-http" % "0.5"
 ```
 
 ### Spray
 
 ```scala
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-spray" % "0.4"
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-spray" % "0.5"
 ```
 
 ### Generic Akka Project
 
 ```scala
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.4"
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.5"
 ```
 
 ### Snapshots
@@ -23,7 +29,7 @@ libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.4"
 ```scala
 resolvers += Resolver.sonatypeRepo("snapshots")
 
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.5-SNAPSHOT" changing()
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.6-SNAPSHOT" changing()
 ```
 
 Or, using maven:
@@ -32,7 +38,7 @@ Or, using maven:
 <dependency>
     <groupId>com.github.levkhomich</groupId>
     <artifactId>akka-tracing-core_${project.scala.version}</artifactId>
-    <version>0.5-SNAPSHOT</version>
+    <version>0.6-SNAPSHOT</version>
 </dependency>
 ```
 
