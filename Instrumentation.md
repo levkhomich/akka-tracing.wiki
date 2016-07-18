@@ -55,7 +55,7 @@ Request's class simple name is used as a span name by default. You can change it
 
 ## Submitting
 
-After you mark that message processing was finished by marking response with `someMessage.asResponseTo(request)` or, if you have no response, with `trace.finish(request)`. Corresponding trace will be closed and submitted to collector service.
+The extension submits spans related to specific messages only after they are marked with `ServerSend` annotation. It can be done by calling `trace.record(msg, TracingAnnotations.ServerSend)`.
 
 ## Examples
 
