@@ -3,7 +3,7 @@ It also should be properly sampled if it leaves origin actor system (it can be d
 
 ### Any class mixed with TracingSupport
 
-It's a simple case that requires you to mark child requests using `childOf(parentRequest)` and their responses by `asResponseTo(childRequest)` methods. This case is covered in [following example](https://github.com/levkhomich/activator-akka-tracing/tree/master/src/main/scala/sample/TraceHierarchy.scala).
+It's a simple case that requires you to mark child requests using `trace.createChild(parentRequest, childRequest)`. This case is covered in [following example](https://github.com/levkhomich/activator-akka-tracing/tree/master/src/main/scala/sample/TraceHierarchy.scala).
 
 ### HttpRequests made using Spray client
 
