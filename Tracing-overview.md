@@ -1,4 +1,4 @@
-The main feature of tracing is ability to record "logs" attached to incoming request. Requests can form hierarchies: for example when you split processing into two pipelines which work independently, or you delegate some part of processing to underlying service. Such request hierarchy is represented in Zipkin by a trace, where each request has it's own span, or a bar on time diagram:
+The main feature of tracing is ability to record "logs" attached to incoming requests. Requests can form hierarchies: for example when you split processing into two pipelines which work independently, or you delegate some part of processing to underlying service. Such request hierarchy is represented in Zipkin by a trace, where each request has it's own span (visible as bars on time diagram):
 
 [![trace example](https://raw.githubusercontent.com/levkhomich/akka-tracing/gh-pages/screenshots/timeline.png)](https://raw.githubusercontent.com/levkhomich/akka-tracing/gh-pages/screenshots/timeline.png)
 
@@ -11,11 +11,11 @@ These "logs" are called basic and binary annotations in terms of Zipkin. Basic a
 
 ### Sampling
 
-Before each trace is created, incoming request needs to pass sampling phase. This mechanism allows to trace only some part of requests reducing overhead when used in production environment. Sample rate can be set using application config (see [[Instrumentation]]).
+Before a trace is created, incoming request passes the sampling phase. This allows to reducing overhead by tracing only small part of incoming requests. Sample rate can be set using application config (see [[Instrumentation]]).
 
-Another way of sampling is using trace propagation mechanism. Basically, you can pass [tracing headers](http://zipkin.io/pages/instrumenting.html#communicating-trace-information) from external system to initiate (or continue, if it was already started) tracing.
+The extension supports [trace propagation mechanism](http://zipkin.io/pages/instrumenting.html#communicating-trace-information). It means that requests passed from external system (which supports Zipkin too) will inherit sampling decisions made previously.
 
 
 ### Submitting
 
-All tracing data are stored on host system until tracing extension is notified that corresponding incoming request processing was finished, or if submit timeout occurs. Any annotations written to already submitted trace are lost.
+All tracing data are stored in the extension until it is notified that corresponding request processing was finished, or until submitting timeout occurs. Any annotations written to already submitted traces are lost.
