@@ -1,1 +1,2 @@
-Please, refer to [original setup guide](http://zipkin.io/pages/quickstart.html).
+Depending on you environment, you may choose to run Zipkin using Docker, fatjar or build it from sources.
+Please, refer to [original setup guide](http://zipkin.io/pages/quickstart.html) for further information.
