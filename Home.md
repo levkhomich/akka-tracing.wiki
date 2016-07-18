@@ -8,7 +8,7 @@ It allows you to:
 - see dependencies between derived requests and their contribution to resulting response time;
 - find and analyse slowest requests in your system.
 
-Distributed tracing approach used by Zipkin synergise with akka-remote and akka-cluster. Extension provides integration with [Play framework](https://github.com/levkhomich/akka-tracing/wiki/Play-integration) and [Spray toolkit](https://github.com/levkhomich/akka-tracing/wiki/Spray-integration).
+Distributed tracing approach used by Zipkin synergise with akka-remote and akka-cluster. Extension provides integration with [Akka HTTP](https://github.com/levkhomich/akka-tracing/wiki/Akka-HTTP-integration), [Play framework](https://github.com/levkhomich/akka-tracing/wiki/Play-integration) and [Spray toolkit](https://github.com/levkhomich/akka-tracing/wiki/Spray-integration).
 
 It is better to see once:
 
