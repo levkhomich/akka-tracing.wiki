@@ -3,25 +3,25 @@
 ### Play
 
 ```scala
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-play" % "0.5"
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-play" % "0.5.1"
 ```
 
 ### Akka HTTP
 
 ```scala
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-http" % "0.5"
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-http" % "0.5.1"
 ```
 
 ### Spray
 
 ```scala
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-spray" % "0.5"
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-spray" % "0.5.1"
 ```
 
 ### Generic Akka Project
 
 ```scala
-libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.5"
+libraryDependencies += "com.github.levkhomich" %% "akka-tracing-core" % "0.5.1"
 ```
 
 ### Snapshots
